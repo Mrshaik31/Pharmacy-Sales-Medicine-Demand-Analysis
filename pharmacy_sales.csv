@@ -1,0 +1,1001 @@
+Medicine_Name,Category,Quantity_Sold,Stock_Left,Price,Sales_Date,Expiry_Date,Season
+Paracetamol,Fever,39,105,72.14,2023-12-30,2025-02-19,Winter
+Vitamin C,Vitamins,19,53,93.75,2023-04-05,2024-07-08,Rainy
+Ibuprofen,Pain Relief,3,7,35.41,2024-05-16,2025-12-05,Winter
+Allegra,Allergy,31,8,20.01,2023-01-28,2024-01-09,Rainy
+Ibuprofen,Pain Relief,32,83,20.63,2023-03-20,2023-04-11,Rainy
+Insulin,Diabetes,4,68,233.84,2024-02-18,2025-10-19,Winter
+Allegra,Allergy,12,63,96.65,2023-08-23,2024-06-30,Rainy
+Cetirizine,Allergy,5,133,59.31,2024-03-19,2025-01-19,Winter
+Metformin,Diabetes,26,112,312.33,2024-12-25,2026-08-18,Winter
+Ibuprofen,Pain Relief,45,141,14.2,2024-08-14,2024-11-09,Rainy
+Azithromycin,Fever,19,152,88.43,2023-11-21,2025-12-02,Winter
+Paracetamol,Fever,51,112,38.84,2024-03-20,2026-06-11,Rainy
+Vitamin C,Vitamins,2,55,43.84,2024-09-09,2025-09-06,Summer
+Vitamin C,Vitamins,17,96,60.27,2023-08-07,2026-02-02,Winter
+Vitamin C,Vitamins,48,94,21.33,2024-05-05,2025-03-02,Winter
+Vicks VapoRub,Cold,82,198,63.06,2024-12-28,2025-03-21,Winter
+Vicks VapoRub,Cold,17,150,55.54,2024-01-11,2026-10-31,Summer
+Benadryl,Cold,59,125,73.65,2024-12-17,2027-04-21,Winter
+Dolo 650,Fever,72,96,73.0,2024-09-05,2027-03-12,Rainy
+Paracetamol,Fever,4,13,45.84,2023-02-14,2025-06-09,Summer
+Allegra,Allergy,12,102,70.94,2024-06-10,2025-10-10,Rainy
+Dolo 650,Fever,49,83,45.57,2023-07-26,2026-05-22,Rainy
+Metformin,Diabetes,48,122,220.88,2024-07-24,2026-01-09,Summer
+Azithromycin,Fever,73,54,78.0,2023-07-04,2024-12-05,Rainy
+Crocin,Fever,40,199,31.39,2023-10-04,2025-05-12,Summer
+Azithromycin,Fever,9,128,20.25,2023-03-14,2023-08-21,Winter
+Vitamin C,Vitamins,32,106,42.67,2023-12-21,2024-06-30,Winter
+Crocin,Fever,33,40,38.41,2023-04-18,2024-05-16,Summer
+Metformin,Diabetes,48,129,467.75,2023-04-09,2024-05-12,Summer
+Vicks VapoRub,Cold,17,184,22.08,2023-03-12,2023-12-12,Summer
+Ibuprofen,Pain Relief,11,41,28.28,2023-03-30,2023-07-17,Winter
+Cetirizine,Allergy,82,90,17.05,2023-10-11,2025-05-02,Summer
+Crocin,Fever,46,96,45.15,2024-11-28,2026-10-01,Summer
+Dolo 650,Fever,44,75,69.18,2024-11-29,2027-08-15,Summer
+Cetirizine,Allergy,44,48,72.87,2023-08-17,2026-07-19,Rainy
+Cetirizine,Allergy,25,0,11.22,2023-07-05,2026-04-14,Winter
+Crocin,Fever,9,23,45.72,2024-01-15,2026-08-08,Winter
+Vicks VapoRub,Cold,75,148,32.32,2024-07-17,2026-01-08,Winter
+Ibuprofen,Pain Relief,10,170,63.48,2023-02-22,2023-05-27,Summer
+Vitamin C,Vitamins,1,26,50.34,2023-04-03,2024-04-20,Rainy
+Benadryl,Cold,29,62,65.26,2024-02-04,2024-04-24,Rainy
+Dolo 650,Fever,58,173,26.1,2024-02-14,2025-07-01,Rainy
+Azithromycin,Fever,40,126,31.48,2023-07-13,2025-08-04,Winter
+Azithromycin,Fever,39,41,38.98,2024-05-21,2025-06-04,Winter
+Allegra,Allergy,17,20,13.1,2024-05-07,2027-04-10,Winter
+Insulin,Diabetes,37,118,391.4,2023-08-11,2025-09-09,Winter
+Ibuprofen,Pain Relief,27,194,19.95,2023-08-22,2025-04-11,Winter
+Allegra,Allergy,31,145,90.65,2023-03-23,2023-07-30,Winter
+Azithromycin,Fever,71,107,39.95,2024-03-19,2024-03-29,Rainy
+Insulin,Diabetes,22,83,211.22,2024-06-26,2027-02-04,Summer
+Vitamin C,Vitamins,12,101,76.56,2024-03-09,2026-02-08,Winter
+Benadryl,Cold,12,78,59.63,2024-08-27,2026-10-17,Summer
+Dolo 650,Fever,48,192,94.98,2023-12-17,2024-09-19,Rainy
+Azithromycin,Fever,63,108,39.18,2023-04-17,2026-02-12,Rainy
+Ibuprofen,Pain Relief,23,78,71.01,2024-06-18,2025-07-28,Winter
+Azithromycin,Fever,17,128,53.12,2024-07-17,2026-08-07,Winter
+Ibuprofen,Pain Relief,39,141,27.35,2023-10-08,2025-02-21,Summer
+Benadryl,Cold,49,3,38.72,2024-04-29,2024-06-16,Summer
+Dolo 650,Fever,31,153,59.67,2024-03-15,2026-11-04,Winter
+Vitamin C,Vitamins,17,20,102.15,2023-04-24,2025-08-19,Summer
+Ibuprofen,Pain Relief,37,188,48.76,2023-02-07,2023-05-19,Summer
+Metformin,Diabetes,7,160,392.38,2023-08-05,2024-08-21,Rainy
+Dolo 650,Fever,32,43,15.08,2023-07-27,2023-09-28,Winter
+Allegra,Allergy,26,154,65.54,2023-06-02,2025-02-27,Summer
+Dolo 650,Fever,80,78,94.92,2023-12-09,2026-10-09,Rainy
+Cetirizine,Allergy,20,191,57.26,2023-09-19,2024-09-27,Rainy
+Azithromycin,Fever,1,125,69.89,2023-04-17,2025-05-25,Winter
+Ibuprofen,Pain Relief,30,115,39.72,2024-09-25,2027-07-27,Summer
+Paracetamol,Fever,19,70,81.33,2023-06-28,2024-04-07,Winter
+Allegra,Allergy,33,112,35.61,2023-05-14,2023-11-14,Rainy
+Metformin,Diabetes,6,21,352.32,2023-02-24,2025-04-16,Rainy
+Vicks VapoRub,Cold,6,6,90.8,2023-11-22,2025-12-30,Summer
+Ibuprofen,Pain Relief,28,122,27.23,2023-01-09,2023-11-12,Winter
+Benadryl,Cold,2,165,56.66,2024-02-02,2026-11-10,Summer
+Paracetamol,Fever,44,193,94.09,2024-01-03,2025-02-20,Rainy
+Crocin,Fever,63,151,92.01,2023-07-07,2023-09-07,Rainy
+Paracetamol,Fever,19,30,18.18,2024-11-19,2026-12-28,Winter
+Benadryl,Cold,83,19,31.25,2023-01-11,2025-10-10,Winter
+Metformin,Diabetes,47,2,195.22,2023-07-22,2024-08-06,Summer
+Ibuprofen,Pain Relief,11,77,18.64,2024-10-18,2026-10-17,Rainy
+Insulin,Diabetes,18,37,208.72,2024-06-05,2024-07-01,Rainy
+Insulin,Diabetes,28,144,415.96,2023-12-03,2025-10-31,Winter
+Paracetamol,Fever,16,47,28.99,2024-01-10,2024-12-12,Summer
+Vicks VapoRub,Cold,3,158,33.97,2023-04-20,2025-02-03,Rainy
+Crocin,Fever,63,75,55.59,2024-03-26,2025-05-11,Rainy
+Ibuprofen,Pain Relief,35,142,17.22,2023-03-22,2025-12-26,Rainy
+Crocin,Fever,5,32,60.12,2023-07-27,2024-08-19,Summer
+Azithromycin,Fever,95,67,39.91,2023-06-06,2025-01-18,Rainy
+Paracetamol,Fever,3,121,93.26,2023-01-29,2024-04-12,Summer
+Allegra,Allergy,32,23,48.14,2023-02-24,2025-09-13,Rainy
+Vicks VapoRub,Cold,20,83,20.63,2024-03-04,2026-05-09,Summer
+Metformin,Diabetes,13,112,132.63,2023-11-18,2025-10-01,Summer
+Azithromycin,Fever,9,165,20.8,2023-09-08,2025-12-31,Summer
+Ibuprofen,Pain Relief,22,119,42.69,2023-04-08,2025-10-23,Summer
+Benadryl,Cold,15,104,21.2,2023-12-28,2025-04-30,Summer
+Dolo 650,Fever,18,157,62.48,2024-11-08,2025-11-13,Summer
+Metformin,Diabetes,48,19,220.65,2024-06-03,2026-12-10,Winter
+Dolo 650,Fever,64,103,62.22,2023-04-13,2025-09-19,Rainy
+Cetirizine,Allergy,80,43,63.45,2024-04-16,2025-10-06,Summer
+Ibuprofen,Pain Relief,30,21,93.71,2024-07-22,2025-12-17,Winter
+Insulin,Diabetes,47,143,98.52,2024-08-13,2027-07-05,Winter
+Benadryl,Cold,24,56,19.68,2023-11-21,2024-11-25,Rainy
+Azithromycin,Fever,34,84,30.63,2024-03-31,2026-01-10,Summer
+Insulin,Diabetes,49,90,359.38,2024-07-28,2024-12-28,Winter
+Dolo 650,Fever,23,145,88.77,2023-05-17,2023-12-30,Summer
+Allegra,Allergy,20,182,31.26,2023-10-22,2025-07-25,Rainy
+Paracetamol,Fever,67,196,32.33,2024-01-08,2026-07-19,Rainy
+Azithromycin,Fever,11,15,16.69,2024-09-09,2026-11-16,Summer
+Azithromycin,Fever,43,104,39.92,2024-10-28,2025-01-03,Rainy
+Azithromycin,Fever,41,180,51.85,2023-03-20,2024-01-01,Summer
+Vicks VapoRub,Cold,1,20,55.28,2023-08-25,2025-10-11,Rainy
+Ibuprofen,Pain Relief,16,85,85.62,2023-03-03,2025-10-02,Rainy
+Vitamin C,Vitamins,38,132,29.83,2024-07-15,2027-02-08,Rainy
+Benadryl,Cold,8,119,29.71,2024-06-17,2026-05-01,Rainy
+Dolo 650,Fever,14,21,80.74,2024-11-01,2025-03-05,Summer
+Cetirizine,Allergy,32,174,22.36,2023-06-12,2024-02-07,Rainy
+Azithromycin,Fever,33,93,17.94,2023-11-24,2026-02-26,Summer
+Cetirizine,Allergy,14,179,51.32,2024-05-08,2024-07-16,Winter
+Azithromycin,Fever,24,58,19.73,2024-09-23,2025-01-09,Summer
+Benadryl,Cold,16,20,72.53,2024-10-11,2025-10-11,Summer
+Insulin,Diabetes,20,120,324.1,2024-04-04,2024-10-23,Winter
+Allegra,Allergy,16,62,39.65,2024-05-13,2024-11-25,Rainy
+Benadryl,Cold,87,10,14.17,2024-09-30,2026-03-08,Winter
+Azithromycin,Fever,5,49,19.89,2023-06-28,2026-03-21,Winter
+Benadryl,Cold,26,28,71.16,2023-12-06,2023-12-23,Rainy
+Paracetamol,Fever,43,28,87.17,2024-03-16,2025-06-15,Summer
+Insulin,Diabetes,5,81,62.79,2024-12-05,2026-07-16,Rainy
+Azithromycin,Fever,33,1,71.64,2023-07-04,2023-12-13,Summer
+Dolo 650,Fever,34,200,58.01,2024-11-12,2025-05-04,Winter
+Vitamin C,Vitamins,47,139,66.69,2023-11-18,2024-08-26,Winter
+Insulin,Diabetes,16,199,107.14,2023-06-06,2024-11-01,Summer
+Ibuprofen,Pain Relief,18,176,54.01,2024-11-30,2027-05-21,Winter
+Insulin,Diabetes,29,183,175.91,2024-04-02,2026-07-09,Rainy
+Paracetamol,Fever,38,71,58.37,2024-12-03,2025-03-05,Rainy
+Dolo 650,Fever,6,10,79.34,2024-11-15,2026-11-13,Summer
+Vicks VapoRub,Cold,20,154,11.09,2024-05-02,2026-08-26,Rainy
+Dolo 650,Fever,15,193,34.97,2024-09-05,2025-10-01,Summer
+Ibuprofen,Pain Relief,3,190,25.05,2023-10-10,2024-10-08,Winter
+Dolo 650,Fever,20,109,88.39,2024-10-26,2025-09-16,Summer
+Ibuprofen,Pain Relief,35,107,27.9,2023-09-06,2023-10-07,Winter
+Vicks VapoRub,Cold,45,6,67.02,2023-08-15,2024-05-09,Winter
+Allegra,Allergy,88,34,17.3,2024-01-20,2024-10-13,Summer
+Ibuprofen,Pain Relief,25,175,31.52,2023-09-30,2025-10-20,Winter
+Benadryl,Cold,30,120,19.06,2023-08-21,2024-11-06,Rainy
+Cetirizine,Allergy,13,147,97.9,2024-05-30,2024-10-29,Rainy
+Paracetamol,Fever,72,136,98.72,2023-04-24,2023-05-22,Rainy
+Dolo 650,Fever,29,2,20.61,2024-02-05,2025-09-08,Summer
+Crocin,Fever,11,113,14.38,2023-11-09,2026-07-11,Summer
+Dolo 650,Fever,1,40,69.34,2023-04-03,2024-10-01,Winter
+Vicks VapoRub,Cold,81,186,63.55,2023-02-13,2024-07-09,Winter
+Vicks VapoRub,Cold,3,14,50.75,2023-06-01,2024-11-28,Rainy
+Crocin,Fever,3,7,18.34,2023-03-20,2025-07-15,Summer
+Azithromycin,Fever,10,199,38.13,2023-10-10,2025-05-01,Winter
+Allegra,Allergy,12,180,94.58,2024-08-02,2024-12-11,Winter
+Benadryl,Cold,23,13,92.16,2024-04-18,2024-09-27,Winter
+Dolo 650,Fever,51,175,89.39,2024-07-10,2025-08-12,Rainy
+Metformin,Diabetes,24,20,431.48,2024-03-27,2024-06-14,Winter
+Crocin,Fever,10,118,41.34,2024-09-14,2026-08-12,Winter
+Azithromycin,Fever,6,18,28.12,2023-02-22,2023-07-30,Summer
+Benadryl,Cold,18,200,54.25,2024-08-14,2025-09-03,Summer
+Ibuprofen,Pain Relief,9,165,39.81,2024-01-06,2025-06-25,Summer
+Vitamin C,Vitamins,8,18,103.77,2023-02-27,2024-02-19,Rainy
+Allegra,Allergy,67,112,32.21,2023-07-06,2025-02-20,Summer
+Paracetamol,Fever,3,149,30.85,2024-02-17,2025-06-03,Summer
+Vicks VapoRub,Cold,39,60,90.9,2024-05-24,2024-07-13,Summer
+Paracetamol,Fever,63,110,85.07,2024-02-22,2026-08-19,Rainy
+Benadryl,Cold,77,18,83.91,2024-09-29,2025-08-29,Winter
+Vitamin C,Vitamins,21,191,31.87,2023-03-31,2024-12-25,Summer
+Crocin,Fever,79,99,90.04,2023-02-12,2025-09-13,Rainy
+Crocin,Fever,24,26,32.26,2023-07-27,2026-01-19,Summer
+Insulin,Diabetes,47,52,458.14,2023-08-15,2023-12-07,Winter
+Dolo 650,Fever,5,88,10.18,2023-03-05,2023-09-17,Winter
+Insulin,Diabetes,45,197,471.35,2023-12-01,2025-03-12,Summer
+Ibuprofen,Pain Relief,28,80,32.36,2024-08-10,2027-06-30,Winter
+Benadryl,Cold,66,86,77.53,2023-09-12,2024-01-11,Winter
+Allegra,Allergy,39,188,81.65,2023-09-08,2023-12-08,Rainy
+Crocin,Fever,45,56,17.72,2023-08-30,2025-12-04,Winter
+Metformin,Diabetes,33,197,428.4,2024-01-06,2024-02-26,Winter
+Allegra,Allergy,37,41,51.24,2024-01-22,2027-01-13,Winter
+Insulin,Diabetes,4,195,243.28,2023-02-12,2024-12-25,Winter
+Vitamin C,Vitamins,44,57,76.79,2024-03-22,2025-10-17,Summer
+Insulin,Diabetes,9,49,199.29,2024-04-02,2024-10-08,Summer
+Paracetamol,Fever,82,22,74.5,2023-01-22,2025-04-30,Rainy
+Insulin,Diabetes,16,47,132.05,2024-10-26,2026-05-11,Rainy
+Paracetamol,Fever,43,105,58.68,2023-12-02,2025-08-07,Winter
+Vicks VapoRub,Cold,8,58,72.96,2024-02-24,2026-08-29,Rainy
+Allegra,Allergy,37,167,30.05,2024-06-19,2027-06-14,Winter
+Crocin,Fever,69,163,88.5,2023-01-18,2023-12-09,Rainy
+Crocin,Fever,35,135,83.79,2024-01-08,2024-04-02,Summer
+Vicks VapoRub,Cold,71,165,87.28,2023-03-21,2025-02-24,Winter
+Vicks VapoRub,Cold,46,132,58.49,2023-08-06,2024-01-03,Winter
+Insulin,Diabetes,7,157,414.3,2024-09-03,2025-07-10,Rainy
+Metformin,Diabetes,11,192,353.35,2023-01-06,2024-03-26,Rainy
+Dolo 650,Fever,19,123,47.64,2024-06-26,2025-12-31,Winter
+Benadryl,Cold,36,36,22.11,2024-11-14,2025-07-05,Rainy
+Ibuprofen,Pain Relief,26,82,49.43,2023-08-27,2024-01-29,Winter
+Paracetamol,Fever,30,80,87.42,2023-08-22,2025-03-19,Summer
+Allegra,Allergy,31,175,91.6,2024-02-20,2026-11-09,Rainy
+Azithromycin,Fever,16,123,25.4,2023-09-11,2023-10-04,Summer
+Dolo 650,Fever,5,150,16.65,2024-09-12,2025-07-21,Winter
+Crocin,Fever,43,154,46.95,2023-10-08,2026-06-23,Rainy
+Vicks VapoRub,Cold,71,117,51.07,2023-06-09,2023-08-15,Winter
+Crocin,Fever,73,6,64.39,2024-06-27,2025-12-15,Rainy
+Metformin,Diabetes,32,65,116.12,2023-04-18,2024-02-16,Winter
+Dolo 650,Fever,48,11,18.52,2024-06-18,2024-12-16,Rainy
+Paracetamol,Fever,26,113,41.48,2024-07-01,2026-01-26,Summer
+Ibuprofen,Pain Relief,25,110,67.2,2024-08-20,2027-04-27,Summer
+Dolo 650,Fever,49,123,19.51,2023-12-01,2026-01-31,Rainy
+Allegra,Allergy,59,98,25.27,2023-10-09,2025-01-15,Summer
+Insulin,Diabetes,23,173,409.21,2023-12-03,2025-10-30,Rainy
+Crocin,Fever,47,83,27.17,2023-01-14,2025-09-16,Rainy
+Ibuprofen,Pain Relief,39,165,31.96,2024-02-10,2025-05-26,Summer
+Benadryl,Cold,9,116,57.57,2023-02-26,2026-02-23,Summer
+Vitamin C,Vitamins,43,70,113.58,2023-06-05,2025-10-31,Summer
+Insulin,Diabetes,39,182,248.95,2024-02-13,2026-10-07,Summer
+Allegra,Allergy,43,38,54.12,2023-09-20,2025-09-12,Winter
+Crocin,Fever,49,128,29.24,2023-04-04,2025-10-24,Rainy
+Vitamin C,Vitamins,30,169,96.83,2024-11-14,2025-05-04,Winter
+Allegra,Allergy,60,80,88.98,2023-12-27,2024-02-08,Summer
+Dolo 650,Fever,33,105,68.71,2023-04-02,2024-04-07,Summer
+Paracetamol,Fever,26,197,24.63,2024-10-02,2025-05-26,Summer
+Paracetamol,Fever,7,112,87.69,2023-11-14,2025-02-20,Summer
+Paracetamol,Fever,33,162,45.81,2024-02-28,2025-01-27,Winter
+Cetirizine,Allergy,44,156,82.22,2023-05-14,2026-01-18,Rainy
+Cetirizine,Allergy,30,65,25.72,2023-06-15,2025-09-05,Winter
+Ibuprofen,Pain Relief,22,71,53.53,2024-02-19,2025-01-07,Rainy
+Vitamin C,Vitamins,46,40,84.67,2023-08-26,2024-04-02,Summer
+Dolo 650,Fever,85,39,64.37,2023-10-22,2026-02-15,Rainy
+Benadryl,Cold,20,29,48.72,2024-06-02,2025-12-28,Summer
+Ibuprofen,Pain Relief,46,193,58.79,2023-07-02,2024-04-08,Rainy
+Insulin,Diabetes,12,32,458.91,2024-10-29,2025-12-17,Summer
+Vicks VapoRub,Cold,65,166,27.33,2024-08-18,2026-11-01,Winter
+Metformin,Diabetes,36,169,102.53,2024-09-19,2025-08-02,Summer
+Crocin,Fever,48,8,26.52,2024-03-16,2025-04-26,Summer
+Dolo 650,Fever,28,137,39.02,2023-04-09,2025-08-02,Summer
+Vitamin C,Vitamins,19,159,44.36,2023-07-31,2025-06-03,Winter
+Ibuprofen,Pain Relief,32,141,64.91,2023-08-16,2026-07-04,Summer
+Benadryl,Cold,11,67,10.09,2023-04-10,2025-07-01,Summer
+Cetirizine,Allergy,38,38,70.92,2023-03-21,2025-08-20,Summer
+Paracetamol,Fever,54,138,25.42,2023-11-22,2023-12-14,Rainy
+Ibuprofen,Pain Relief,2,66,67.11,2023-04-17,2023-10-24,Rainy
+Allegra,Allergy,37,139,36.59,2024-06-11,2027-05-09,Rainy
+Metformin,Diabetes,50,154,161.64,2023-11-21,2026-10-31,Rainy
+Paracetamol,Fever,41,64,38.63,2023-04-20,2025-10-17,Summer
+Cetirizine,Allergy,48,95,31.43,2024-12-03,2026-07-11,Rainy
+Vicks VapoRub,Cold,36,21,33.3,2023-04-14,2025-09-18,Summer
+Ibuprofen,Pain Relief,48,181,52.9,2023-08-16,2025-02-24,Summer
+Metformin,Diabetes,24,75,424.81,2024-12-10,2025-03-01,Summer
+Cetirizine,Allergy,33,9,98.22,2024-12-13,2026-02-24,Winter
+Cetirizine,Allergy,7,19,37.07,2024-06-14,2025-03-15,Rainy
+Cetirizine,Allergy,44,50,42.04,2023-11-11,2024-07-08,Summer
+Vicks VapoRub,Cold,80,156,30.48,2023-11-29,2025-07-18,Winter
+Insulin,Diabetes,4,168,347.32,2023-11-05,2024-09-26,Summer
+Insulin,Diabetes,7,177,110.84,2024-10-16,2027-08-28,Summer
+Dolo 650,Fever,17,40,38.89,2024-12-24,2027-03-25,Winter
+Azithromycin,Fever,64,79,81.08,2024-11-24,2026-04-18,Rainy
+Insulin,Diabetes,27,166,380.34,2024-01-08,2025-11-04,Summer
+Vitamin C,Vitamins,34,23,101.75,2023-06-04,2024-02-09,Rainy
+Ibuprofen,Pain Relief,7,18,10.17,2024-04-26,2025-01-01,Winter
+Vitamin C,Vitamins,49,21,129.52,2023-12-05,2025-12-10,Winter
+Benadryl,Cold,25,107,33.84,2024-11-02,2025-07-26,Summer
+Metformin,Diabetes,8,20,330.22,2024-06-29,2025-04-28,Summer
+Paracetamol,Fever,33,152,91.53,2024-08-14,2026-12-27,Winter
+Insulin,Diabetes,17,186,464.35,2024-10-08,2026-08-28,Winter
+Allegra,Allergy,73,8,72.27,2024-08-24,2024-11-13,Summer
+Insulin,Diabetes,41,88,372.96,2024-04-09,2024-11-29,Winter
+Cetirizine,Allergy,2,191,12.27,2023-03-11,2023-04-16,Winter
+Ibuprofen,Pain Relief,11,169,88.21,2023-11-03,2024-03-14,Rainy
+Crocin,Fever,19,144,23.87,2023-03-25,2025-11-10,Winter
+Allegra,Allergy,33,66,61.12,2023-04-07,2023-07-03,Rainy
+Vicks VapoRub,Cold,20,91,55.57,2024-05-25,2025-08-14,Summer
+Allegra,Allergy,28,156,96.94,2023-08-10,2023-10-10,Rainy
+Vitamin C,Vitamins,39,159,26.19,2024-09-07,2026-04-24,Winter
+Ibuprofen,Pain Relief,47,112,62.59,2023-07-31,2023-09-07,Winter
+Ibuprofen,Pain Relief,18,78,69.66,2023-08-16,2023-11-12,Summer
+Insulin,Diabetes,34,138,419.93,2024-05-14,2027-03-31,Rainy
+Cetirizine,Allergy,19,59,70.15,2024-06-20,2027-05-26,Rainy
+Crocin,Fever,30,98,11.02,2023-02-08,2025-07-07,Summer
+Paracetamol,Fever,9,90,80.88,2024-06-03,2025-07-20,Winter
+Azithromycin,Fever,71,197,24.88,2023-06-25,2024-11-16,Rainy
+Allegra,Allergy,61,142,78.53,2023-04-01,2025-11-02,Summer
+Azithromycin,Fever,49,111,93.94,2023-03-09,2025-01-01,Winter
+Benadryl,Cold,44,55,15.78,2023-04-07,2023-06-25,Summer
+Cetirizine,Allergy,9,131,57.82,2024-12-28,2025-10-28,Rainy
+Dolo 650,Fever,40,126,98.24,2023-06-08,2025-05-28,Winter
+Allegra,Allergy,35,132,10.14,2024-11-18,2025-06-02,Summer
+Ibuprofen,Pain Relief,32,9,85.85,2023-12-16,2026-02-02,Winter
+Azithromycin,Fever,55,56,97.72,2023-01-01,2025-09-17,Rainy
+Cetirizine,Allergy,33,53,67.0,2024-06-03,2026-01-20,Rainy
+Dolo 650,Fever,12,25,99.74,2023-02-08,2025-11-09,Summer
+Allegra,Allergy,59,192,38.29,2024-03-06,2026-06-16,Summer
+Metformin,Diabetes,37,75,275.6,2024-12-29,2026-11-08,Rainy
+Dolo 650,Fever,27,189,16.21,2023-01-13,2024-07-10,Rainy
+Vitamin C,Vitamins,37,100,62.28,2024-11-09,2027-09-02,Rainy
+Azithromycin,Fever,67,111,80.91,2024-01-13,2026-11-12,Rainy
+Benadryl,Cold,41,159,32.84,2024-05-18,2025-07-01,Rainy
+Benadryl,Cold,30,65,95.94,2024-01-25,2025-04-21,Summer
+Insulin,Diabetes,39,106,200.31,2023-07-04,2026-06-20,Rainy
+Paracetamol,Fever,74,54,85.36,2024-10-10,2025-07-17,Rainy
+Crocin,Fever,32,117,74.68,2023-02-14,2023-10-31,Summer
+Cetirizine,Allergy,44,190,18.76,2024-10-02,2025-03-12,Summer
+Crocin,Fever,45,163,62.87,2024-06-30,2024-07-31,Winter
+Vitamin C,Vitamins,45,169,119.54,2024-10-03,2026-08-04,Winter
+Ibuprofen,Pain Relief,9,103,90.08,2024-01-22,2026-04-03,Summer
+Benadryl,Cold,75,158,71.64,2023-03-03,2023-04-05,Winter
+Cetirizine,Allergy,22,120,25.74,2024-07-28,2026-05-21,Rainy
+Cetirizine,Allergy,3,117,98.03,2023-04-07,2026-02-26,Rainy
+Allegra,Allergy,49,69,15.19,2024-10-05,2025-10-28,Winter
+Crocin,Fever,6,154,15.09,2024-02-18,2026-12-11,Summer
+Azithromycin,Fever,7,197,26.32,2023-12-23,2024-09-21,Winter
+Metformin,Diabetes,18,161,404.91,2024-08-09,2027-07-15,Winter
+Vitamin C,Vitamins,25,179,40.71,2023-12-26,2024-06-14,Winter
+Cetirizine,Allergy,23,75,59.46,2024-12-18,2027-08-21,Winter
+Benadryl,Cold,69,127,60.47,2023-06-15,2023-12-10,Winter
+Allegra,Allergy,35,82,87.5,2023-07-11,2025-02-14,Winter
+Benadryl,Cold,57,29,59.79,2023-06-26,2024-11-07,Winter
+Crocin,Fever,30,29,72.07,2023-12-07,2026-11-09,Summer
+Cetirizine,Allergy,28,182,86.96,2023-10-23,2026-02-04,Summer
+Crocin,Fever,1,70,87.29,2023-08-20,2026-07-23,Winter
+Metformin,Diabetes,1,87,86.92,2024-05-14,2025-02-13,Summer
+Crocin,Fever,33,78,11.14,2024-07-27,2026-02-28,Rainy
+Benadryl,Cold,44,155,51.79,2024-10-30,2027-10-08,Summer
+Benadryl,Cold,46,194,55.82,2024-11-30,2025-06-12,Summer
+Vitamin C,Vitamins,27,103,77.14,2023-12-27,2025-11-11,Winter
+Metformin,Diabetes,49,12,347.64,2024-12-05,2027-10-24,Rainy
+Ibuprofen,Pain Relief,48,102,11.9,2024-02-25,2024-07-14,Rainy
+Vicks VapoRub,Cold,70,121,18.6,2023-12-03,2026-10-10,Winter
+Cetirizine,Allergy,33,67,15.08,2024-08-14,2024-10-19,Rainy
+Crocin,Fever,87,137,19.68,2024-01-24,2027-01-18,Rainy
+Vicks VapoRub,Cold,60,70,89.56,2023-07-14,2024-08-11,Winter
+Dolo 650,Fever,11,139,47.93,2023-06-19,2024-06-02,Winter
+Insulin,Diabetes,2,77,407.25,2024-10-11,2025-10-04,Rainy
+Ibuprofen,Pain Relief,19,140,50.24,2023-10-21,2024-09-09,Summer
+Insulin,Diabetes,34,161,416.4,2023-02-18,2023-05-18,Winter
+Crocin,Fever,16,107,51.82,2023-02-21,2025-02-17,Winter
+Allegra,Allergy,31,37,32.7,2023-05-13,2025-07-06,Rainy
+Vitamin C,Vitamins,26,58,109.94,2023-11-05,2026-09-06,Winter
+Insulin,Diabetes,3,194,171.86,2024-09-08,2025-06-29,Winter
+Azithromycin,Fever,12,8,50.93,2023-11-25,2024-04-17,Summer
+Vicks VapoRub,Cold,72,145,38.46,2023-11-10,2024-11-09,Winter
+Metformin,Diabetes,31,173,384.04,2024-04-14,2026-12-11,Rainy
+Allegra,Allergy,44,118,78.87,2024-05-04,2024-07-06,Winter
+Azithromycin,Fever,44,144,82.32,2024-05-19,2027-01-30,Summer
+Dolo 650,Fever,43,146,58.87,2024-03-11,2026-02-04,Summer
+Ibuprofen,Pain Relief,16,198,99.47,2023-10-10,2026-01-01,Summer
+Azithromycin,Fever,13,4,81.0,2024-07-01,2026-08-24,Summer
+Vicks VapoRub,Cold,1,56,88.03,2023-08-03,2026-04-23,Summer
+Vicks VapoRub,Cold,40,145,46.71,2024-11-10,2026-04-20,Winter
+Ibuprofen,Pain Relief,36,185,59.87,2024-10-26,2027-01-11,Winter
+Azithromycin,Fever,27,64,68.65,2023-10-01,2024-10-25,Winter
+Allegra,Allergy,82,28,95.39,2023-03-05,2023-06-07,Summer
+Allegra,Allergy,28,141,36.63,2023-04-26,2024-11-12,Summer
+Metformin,Diabetes,43,57,208.08,2023-06-22,2026-01-10,Winter
+Ibuprofen,Pain Relief,30,118,61.82,2024-07-13,2025-04-01,Summer
+Benadryl,Cold,34,130,71.83,2023-02-24,2023-09-15,Winter
+Cetirizine,Allergy,56,183,49.75,2023-04-22,2026-03-23,Summer
+Dolo 650,Fever,22,24,13.64,2023-10-30,2024-06-16,Winter
+Vicks VapoRub,Cold,11,22,23.87,2024-04-27,2027-02-17,Summer
+Azithromycin,Fever,79,125,25.51,2024-04-16,2025-12-31,Rainy
+Metformin,Diabetes,50,5,86.18,2024-05-25,2026-10-02,Rainy
+Vicks VapoRub,Cold,48,45,34.53,2024-10-27,2026-06-26,Summer
+Ibuprofen,Pain Relief,34,102,34.24,2023-07-22,2025-07-14,Summer
+Vitamin C,Vitamins,27,103,93.21,2024-09-20,2026-09-06,Rainy
+Benadryl,Cold,46,101,91.61,2024-04-03,2026-06-20,Summer
+Vitamin C,Vitamins,48,79,139.75,2023-03-01,2025-02-23,Rainy
+Azithromycin,Fever,3,115,17.45,2024-02-10,2025-02-04,Summer
+Azithromycin,Fever,11,48,53.21,2023-04-14,2024-04-15,Summer
+Crocin,Fever,43,67,88.94,2024-06-05,2026-07-20,Summer
+Allegra,Allergy,50,66,55.56,2024-11-21,2027-01-26,Winter
+Insulin,Diabetes,31,51,245.89,2023-06-23,2026-06-12,Summer
+Cetirizine,Allergy,15,13,52.38,2023-08-23,2024-10-17,Winter
+Metformin,Diabetes,36,143,439.66,2023-01-05,2025-01-13,Summer
+Vicks VapoRub,Cold,39,136,67.13,2023-11-10,2025-08-27,Summer
+Allegra,Allergy,49,8,15.55,2023-07-22,2026-01-24,Rainy
+Ibuprofen,Pain Relief,22,140,60.92,2023-03-31,2026-03-11,Summer
+Azithromycin,Fever,26,8,32.84,2024-02-13,2024-08-31,Winter
+Insulin,Diabetes,2,96,338.43,2023-12-16,2026-11-09,Rainy
+Allegra,Allergy,16,137,16.03,2023-07-05,2024-07-05,Winter
+Cetirizine,Allergy,19,181,60.82,2024-02-19,2025-10-29,Winter
+Benadryl,Cold,46,30,32.62,2024-02-24,2026-11-01,Winter
+Allegra,Allergy,91,198,53.25,2024-07-15,2027-05-28,Summer
+Vicks VapoRub,Cold,21,173,73.47,2024-06-07,2027-02-24,Summer
+Azithromycin,Fever,47,197,87.82,2023-09-20,2024-10-31,Summer
+Azithromycin,Fever,33,54,33.69,2024-08-07,2027-03-09,Rainy
+Azithromycin,Fever,33,143,72.63,2024-01-29,2025-08-07,Summer
+Cetirizine,Allergy,83,172,43.85,2023-10-02,2024-06-08,Summer
+Vicks VapoRub,Cold,61,100,14.94,2024-07-30,2027-05-05,Winter
+Benadryl,Cold,35,191,31.68,2023-03-04,2024-11-01,Summer
+Allegra,Allergy,77,67,59.58,2024-01-31,2024-11-17,Summer
+Benadryl,Cold,55,164,63.02,2023-12-30,2024-11-01,Winter
+Vitamin C,Vitamins,18,2,60.21,2023-10-12,2026-07-29,Winter
+Cetirizine,Allergy,21,92,95.68,2024-06-19,2025-01-27,Winter
+Paracetamol,Fever,76,144,59.33,2023-05-23,2024-08-29,Rainy
+Ibuprofen,Pain Relief,40,191,71.44,2024-02-15,2024-02-26,Winter
+Allegra,Allergy,56,129,49.57,2023-09-10,2024-11-09,Summer
+Vitamin C,Vitamins,50,199,33.25,2024-08-25,2026-10-08,Summer
+Metformin,Diabetes,10,128,282.19,2023-07-11,2025-04-28,Winter
+Cetirizine,Allergy,42,160,62.27,2024-11-16,2025-08-25,Summer
+Cetirizine,Allergy,26,108,40.22,2023-05-10,2023-12-07,Rainy
+Ibuprofen,Pain Relief,45,60,25.36,2023-08-24,2023-12-19,Rainy
+Cetirizine,Allergy,66,141,90.41,2023-06-13,2026-05-27,Summer
+Azithromycin,Fever,45,134,47.4,2023-12-31,2024-09-24,Winter
+Allegra,Allergy,86,145,49.56,2023-01-24,2025-12-25,Summer
+Ibuprofen,Pain Relief,47,196,22.47,2024-12-16,2026-04-25,Summer
+Azithromycin,Fever,17,73,42.97,2023-05-05,2025-03-15,Winter
+Allegra,Allergy,44,197,63.98,2023-10-09,2025-01-23,Winter
+Insulin,Diabetes,49,5,471.51,2023-02-10,2025-10-12,Winter
+Insulin,Diabetes,6,50,308.13,2024-02-08,2025-04-27,Summer
+Benadryl,Cold,21,0,83.82,2023-03-19,2024-08-06,Winter
+Vitamin C,Vitamins,26,168,116.74,2023-07-01,2025-04-28,Winter
+Allegra,Allergy,24,97,99.41,2024-08-10,2026-03-17,Rainy
+Cetirizine,Allergy,39,6,31.42,2024-09-11,2027-01-08,Rainy
+Insulin,Diabetes,41,163,222.55,2024-07-28,2025-07-11,Winter
+Vitamin C,Vitamins,8,197,119.81,2024-11-27,2026-02-21,Rainy
+Vicks VapoRub,Cold,6,43,99.09,2023-01-05,2024-12-13,Rainy
+Insulin,Diabetes,15,177,310.87,2024-03-14,2026-05-16,Summer
+Ibuprofen,Pain Relief,40,200,66.65,2023-01-07,2023-12-03,Rainy
+Azithromycin,Fever,27,27,85.18,2023-07-04,2025-04-06,Summer
+Allegra,Allergy,48,32,59.93,2024-12-07,2027-05-31,Rainy
+Paracetamol,Fever,75,2,82.62,2024-03-06,2026-05-02,Rainy
+Vitamin C,Vitamins,30,30,85.82,2024-03-05,2024-03-28,Winter
+Azithromycin,Fever,45,1,49.37,2024-11-04,2027-08-02,Rainy
+Crocin,Fever,86,102,69.49,2024-10-10,2026-11-25,Rainy
+Benadryl,Cold,45,23,27.86,2024-06-27,2024-09-13,Rainy
+Crocin,Fever,54,71,64.01,2023-07-08,2025-02-04,Rainy
+Vicks VapoRub,Cold,27,52,46.44,2024-01-27,2025-07-02,Rainy
+Ibuprofen,Pain Relief,41,13,28.34,2023-05-03,2025-11-07,Rainy
+Metformin,Diabetes,48,90,201.62,2023-11-25,2024-05-26,Winter
+Ibuprofen,Pain Relief,5,44,69.93,2023-06-29,2024-08-07,Winter
+Crocin,Fever,69,28,97.89,2024-06-18,2024-07-31,Rainy
+Metformin,Diabetes,27,187,313.8,2024-10-24,2027-09-09,Rainy
+Benadryl,Cold,71,199,78.46,2023-06-15,2025-04-07,Winter
+Azithromycin,Fever,58,181,83.63,2024-09-03,2027-03-23,Rainy
+Paracetamol,Fever,17,108,61.43,2024-09-11,2026-03-24,Summer
+Benadryl,Cold,47,6,99.03,2024-06-19,2025-11-07,Winter
+Paracetamol,Fever,2,118,55.04,2023-12-04,2024-05-13,Winter
+Allegra,Allergy,45,25,23.07,2023-04-11,2026-03-11,Summer
+Allegra,Allergy,48,116,39.36,2024-02-02,2027-01-01,Rainy
+Vitamin C,Vitamins,9,15,117.74,2024-09-15,2026-10-31,Rainy
+Insulin,Diabetes,11,28,419.1,2024-09-18,2026-12-17,Summer
+Allegra,Allergy,19,36,74.21,2023-07-26,2025-05-31,Winter
+Vicks VapoRub,Cold,28,126,27.92,2024-11-05,2025-12-10,Summer
+Allegra,Allergy,34,11,98.56,2024-01-03,2024-12-09,Rainy
+Paracetamol,Fever,49,178,23.39,2024-03-31,2026-11-06,Winter
+Azithromycin,Fever,53,64,34.84,2023-05-28,2025-08-08,Rainy
+Benadryl,Cold,25,175,86.02,2023-11-03,2026-05-07,Summer
+Insulin,Diabetes,19,178,103.45,2023-02-18,2025-03-21,Rainy
+Vicks VapoRub,Cold,39,130,37.79,2024-02-27,2026-06-27,Summer
+Cetirizine,Allergy,10,72,14.64,2024-08-09,2026-04-05,Rainy
+Benadryl,Cold,37,65,89.02,2024-12-06,2025-10-14,Summer
+Vicks VapoRub,Cold,60,138,99.92,2024-07-25,2026-07-03,Winter
+Azithromycin,Fever,23,29,51.02,2024-04-19,2025-06-30,Winter
+Ibuprofen,Pain Relief,46,33,61.63,2023-06-09,2023-08-24,Rainy
+Benadryl,Cold,7,1,88.31,2023-12-26,2026-07-15,Summer
+Insulin,Diabetes,18,68,357.35,2024-04-16,2025-02-23,Rainy
+Crocin,Fever,5,163,59.68,2023-01-30,2023-10-16,Summer
+Cetirizine,Allergy,70,14,92.02,2023-09-24,2026-04-13,Summer
+Vitamin C,Vitamins,41,152,84.34,2023-03-20,2025-06-23,Summer
+Ibuprofen,Pain Relief,10,101,93.06,2023-01-08,2025-10-20,Rainy
+Vicks VapoRub,Cold,38,69,38.75,2024-11-16,2027-03-04,Summer
+Allegra,Allergy,62,154,10.86,2024-10-28,2027-01-29,Summer
+Paracetamol,Fever,33,94,62.97,2023-08-22,2025-04-16,Winter
+Dolo 650,Fever,34,184,71.7,2024-09-17,2025-04-12,Summer
+Insulin,Diabetes,41,166,459.66,2023-08-30,2026-07-08,Summer
+Azithromycin,Fever,36,127,96.75,2023-11-06,2026-02-02,Winter
+Vitamin C,Vitamins,40,15,33.27,2024-09-28,2026-09-14,Rainy
+Metformin,Diabetes,36,84,139.59,2024-12-18,2026-05-29,Winter
+Crocin,Fever,17,177,95.56,2023-03-29,2023-07-02,Winter
+Insulin,Diabetes,10,160,333.3,2024-05-02,2025-05-11,Rainy
+Crocin,Fever,12,200,42.16,2023-09-18,2023-11-25,Summer
+Cetirizine,Allergy,50,136,96.74,2024-06-14,2026-06-07,Winter
+Vicks VapoRub,Cold,41,31,63.0,2024-05-17,2026-10-31,Rainy
+Paracetamol,Fever,2,19,48.53,2024-04-22,2026-01-02,Winter
+Azithromycin,Fever,3,167,16.15,2024-03-26,2024-08-05,Summer
+Insulin,Diabetes,34,91,294.38,2024-07-19,2026-04-04,Winter
+Paracetamol,Fever,8,46,58.99,2024-08-25,2026-02-26,Winter
+Cetirizine,Allergy,36,6,66.45,2023-06-13,2026-04-29,Rainy
+Azithromycin,Fever,18,61,86.59,2024-02-03,2024-05-11,Winter
+Paracetamol,Fever,67,120,84.55,2023-12-25,2025-04-09,Rainy
+Cetirizine,Allergy,64,57,63.63,2024-03-20,2024-07-15,Summer
+Metformin,Diabetes,34,157,365.45,2023-11-18,2024-04-03,Summer
+Allegra,Allergy,34,24,14.87,2024-05-14,2025-11-17,Winter
+Paracetamol,Fever,80,173,23.5,2024-12-24,2027-01-21,Rainy
+Vicks VapoRub,Cold,2,42,55.72,2023-09-07,2025-01-13,Summer
+Benadryl,Cold,38,133,45.52,2023-04-16,2024-07-26,Rainy
+Benadryl,Cold,4,100,40.88,2024-07-18,2025-03-23,Summer
+Vicks VapoRub,Cold,28,44,65.42,2023-06-09,2024-05-26,Rainy
+Paracetamol,Fever,48,54,65.89,2024-11-03,2026-08-15,Rainy
+Azithromycin,Fever,14,200,24.64,2023-07-24,2026-06-28,Summer
+Azithromycin,Fever,6,159,87.63,2024-02-12,2026-06-17,Winter
+Metformin,Diabetes,20,183,473.5,2024-02-02,2026-10-05,Summer
+Crocin,Fever,48,133,95.73,2024-02-17,2025-02-12,Winter
+Vitamin C,Vitamins,7,194,117.39,2023-02-28,2025-05-11,Winter
+Ibuprofen,Pain Relief,6,100,87.81,2024-04-29,2025-12-02,Winter
+Insulin,Diabetes,48,175,247.4,2023-06-09,2026-06-03,Winter
+Paracetamol,Fever,29,103,94.64,2024-09-16,2026-03-15,Rainy
+Dolo 650,Fever,67,115,62.8,2023-01-26,2024-10-11,Rainy
+Metformin,Diabetes,3,7,156.31,2023-04-16,2023-12-20,Rainy
+Azithromycin,Fever,15,90,76.02,2024-04-08,2026-12-30,Summer
+Crocin,Fever,2,188,20.22,2024-05-30,2026-06-30,Summer
+Ibuprofen,Pain Relief,7,44,14.47,2024-10-19,2024-12-29,Winter
+Vitamin C,Vitamins,31,50,85.12,2023-05-23,2024-08-13,Summer
+Metformin,Diabetes,34,53,66.65,2024-05-06,2024-08-13,Winter
+Ibuprofen,Pain Relief,1,108,76.06,2023-05-27,2025-10-28,Rainy
+Dolo 650,Fever,25,48,32.28,2024-09-23,2026-01-30,Winter
+Ibuprofen,Pain Relief,46,136,92.15,2023-01-23,2024-01-26,Winter
+Azithromycin,Fever,68,39,99.11,2024-10-04,2026-07-03,Rainy
+Allegra,Allergy,29,136,88.94,2024-06-18,2027-03-08,Winter
+Vicks VapoRub,Cold,4,84,94.44,2023-03-27,2024-02-18,Summer
+Dolo 650,Fever,46,34,51.38,2024-03-14,2025-11-30,Winter
+Insulin,Diabetes,10,73,111.69,2024-01-17,2025-08-29,Winter
+Crocin,Fever,6,55,68.05,2023-10-22,2025-04-15,Winter
+Paracetamol,Fever,59,18,75.58,2024-02-11,2026-02-26,Rainy
+Benadryl,Cold,24,146,94.43,2023-02-28,2025-09-23,Winter
+Vitamin C,Vitamins,41,158,84.41,2024-02-01,2024-04-04,Rainy
+Paracetamol,Fever,73,137,29.08,2023-11-17,2024-06-27,Rainy
+Dolo 650,Fever,14,63,20.93,2023-03-20,2024-08-25,Summer
+Vitamin C,Vitamins,38,115,54.82,2023-11-28,2025-08-08,Rainy
+Paracetamol,Fever,14,106,69.36,2024-09-01,2027-02-07,Summer
+Benadryl,Cold,38,113,50.13,2024-10-27,2027-02-09,Winter
+Ibuprofen,Pain Relief,22,8,90.12,2023-01-20,2025-02-08,Summer
+Allegra,Allergy,26,170,28.34,2023-01-02,2023-09-28,Winter
+Crocin,Fever,11,109,94.97,2024-07-29,2024-11-12,Summer
+Cetirizine,Allergy,46,119,73.1,2023-05-20,2023-12-10,Summer
+Dolo 650,Fever,35,35,82.84,2023-05-26,2025-09-18,Rainy
+Vicks VapoRub,Cold,12,153,86.56,2024-10-27,2027-09-28,Summer
+Benadryl,Cold,22,65,86.92,2024-06-05,2026-12-03,Rainy
+Ibuprofen,Pain Relief,36,162,27.18,2023-09-29,2024-11-14,Summer
+Crocin,Fever,47,171,77.86,2023-07-23,2024-08-07,Winter
+Metformin,Diabetes,10,50,214.56,2024-07-02,2027-04-05,Winter
+Insulin,Diabetes,44,192,191.69,2023-09-26,2024-01-24,Summer
+Paracetamol,Fever,67,133,17.98,2024-09-14,2025-10-12,Rainy
+Cetirizine,Allergy,37,107,76.99,2024-08-26,2025-08-17,Summer
+Vicks VapoRub,Cold,43,29,53.97,2024-06-14,2025-04-24,Summer
+Ibuprofen,Pain Relief,18,41,89.44,2023-07-09,2025-01-06,Rainy
+Metformin,Diabetes,10,46,401.51,2023-07-26,2026-02-21,Summer
+Allegra,Allergy,33,65,26.89,2023-10-09,2025-07-17,Winter
+Dolo 650,Fever,44,180,94.97,2024-06-12,2027-03-10,Summer
+Paracetamol,Fever,2,45,93.92,2023-11-04,2025-02-15,Summer
+Paracetamol,Fever,27,82,81.31,2023-11-12,2026-04-26,Winter
+Dolo 650,Fever,68,170,15.18,2023-05-14,2025-05-26,Rainy
+Ibuprofen,Pain Relief,9,72,11.71,2024-10-18,2025-10-15,Summer
+Benadryl,Cold,68,177,87.02,2024-02-04,2025-11-14,Winter
+Ibuprofen,Pain Relief,23,127,26.18,2024-03-29,2027-01-21,Rainy
+Vicks VapoRub,Cold,13,80,79.37,2023-01-15,2024-04-11,Summer
+Benadryl,Cold,44,184,88.93,2023-06-13,2025-11-30,Winter
+Benadryl,Cold,3,140,32.61,2023-05-10,2025-10-28,Summer
+Dolo 650,Fever,14,41,69.91,2024-03-26,2025-01-18,Winter
+Crocin,Fever,56,114,65.81,2023-09-29,2026-08-17,Rainy
+Paracetamol,Fever,1,31,15.42,2023-06-10,2024-07-03,Summer
+Vitamin C,Vitamins,24,143,37.99,2023-10-22,2024-09-23,Summer
+Metformin,Diabetes,6,12,87.32,2023-11-04,2024-02-15,Summer
+Cetirizine,Allergy,33,18,63.88,2024-03-20,2024-08-09,Summer
+Dolo 650,Fever,36,29,11.04,2023-06-24,2024-08-12,Winter
+Benadryl,Cold,62,145,21.94,2023-06-28,2024-08-07,Winter
+Vitamin C,Vitamins,42,179,112.1,2024-03-21,2025-09-21,Summer
+Vitamin C,Vitamins,34,183,122.27,2024-10-12,2025-01-27,Summer
+Metformin,Diabetes,43,31,81.58,2023-01-30,2024-08-08,Summer
+Metformin,Diabetes,28,74,320.06,2023-10-21,2025-10-25,Rainy
+Crocin,Fever,10,52,28.22,2024-05-23,2024-07-16,Summer
+Insulin,Diabetes,6,64,236.1,2024-11-09,2027-09-12,Rainy
+Allegra,Allergy,58,154,66.63,2024-04-20,2025-10-12,Summer
+Benadryl,Cold,5,123,37.68,2024-03-22,2026-04-06,Summer
+Vitamin C,Vitamins,39,43,45.11,2023-04-15,2024-07-27,Winter
+Paracetamol,Fever,18,50,79.05,2024-12-29,2027-07-21,Summer
+Ibuprofen,Pain Relief,9,115,52.85,2023-02-01,2025-08-02,Winter
+Azithromycin,Fever,19,4,13.72,2023-03-27,2023-06-20,Summer
+Crocin,Fever,43,24,39.21,2023-06-06,2025-11-08,Rainy
+Insulin,Diabetes,2,100,423.57,2023-01-11,2024-08-16,Summer
+Ibuprofen,Pain Relief,6,110,43.8,2024-04-24,2025-06-27,Rainy
+Insulin,Diabetes,20,98,478.56,2024-04-04,2025-04-11,Summer
+Paracetamol,Fever,74,180,74.57,2024-09-29,2027-01-21,Rainy
+Allegra,Allergy,18,21,91.17,2023-03-25,2023-10-02,Rainy
+Insulin,Diabetes,42,170,308.35,2024-04-02,2026-08-30,Summer
+Vitamin C,Vitamins,6,197,43.57,2024-05-15,2024-12-31,Winter
+Vicks VapoRub,Cold,37,105,28.98,2023-03-08,2023-12-06,Winter
+Ibuprofen,Pain Relief,26,174,38.16,2024-09-17,2025-10-30,Rainy
+Azithromycin,Fever,34,143,96.29,2023-03-04,2023-08-01,Winter
+Allegra,Allergy,1,24,64.47,2024-03-30,2025-04-09,Winter
+Ibuprofen,Pain Relief,38,198,80.85,2023-10-24,2026-07-27,Winter
+Benadryl,Cold,5,48,89.62,2024-01-07,2025-01-01,Summer
+Dolo 650,Fever,54,36,89.49,2024-06-08,2025-10-09,Rainy
+Vitamin C,Vitamins,19,110,53.14,2024-07-26,2025-04-14,Winter
+Azithromycin,Fever,9,94,92.07,2023-11-03,2026-03-01,Winter
+Insulin,Diabetes,32,11,407.25,2023-04-18,2026-04-11,Summer
+Allegra,Allergy,48,42,16.94,2023-11-19,2026-05-19,Summer
+Paracetamol,Fever,27,4,38.77,2024-08-20,2025-05-31,Winter
+Insulin,Diabetes,47,18,350.47,2023-08-25,2025-04-09,Summer
+Ibuprofen,Pain Relief,3,118,62.35,2024-03-30,2026-06-08,Summer
+Crocin,Fever,10,142,99.02,2024-09-13,2027-02-06,Winter
+Vitamin C,Vitamins,48,170,91.03,2024-02-12,2025-08-08,Rainy
+Dolo 650,Fever,24,90,91.36,2023-04-16,2024-12-20,Winter
+Ibuprofen,Pain Relief,39,113,43.69,2024-10-30,2027-06-25,Winter
+Paracetamol,Fever,57,56,45.34,2024-04-20,2027-01-03,Rainy
+Crocin,Fever,65,39,67.91,2023-07-13,2024-02-27,Rainy
+Allegra,Allergy,61,16,45.57,2024-04-20,2026-09-20,Summer
+Benadryl,Cold,24,47,39.17,2024-05-14,2025-10-16,Winter
+Vitamin C,Vitamins,14,63,102.75,2024-05-10,2027-03-22,Winter
+Allegra,Allergy,29,82,33.46,2024-11-16,2024-12-05,Rainy
+Insulin,Diabetes,6,15,436.75,2023-02-19,2025-01-05,Rainy
+Insulin,Diabetes,22,41,215.93,2024-09-30,2027-08-11,Summer
+Vicks VapoRub,Cold,47,193,88.4,2023-10-27,2024-03-20,Rainy
+Allegra,Allergy,24,53,70.26,2024-07-20,2026-02-25,Rainy
+Dolo 650,Fever,1,91,16.58,2024-08-24,2026-03-26,Summer
+Allegra,Allergy,27,22,24.45,2023-12-14,2025-03-07,Winter
+Azithromycin,Fever,15,98,22.59,2024-03-31,2024-10-20,Summer
+Vitamin C,Vitamins,28,13,83.27,2024-10-10,2027-02-28,Summer
+Ibuprofen,Pain Relief,1,124,60.57,2023-08-19,2023-10-22,Rainy
+Crocin,Fever,14,3,65.9,2024-11-13,2027-03-06,Summer
+Cetirizine,Allergy,13,113,97.81,2023-01-30,2025-07-17,Winter
+Ibuprofen,Pain Relief,38,197,64.0,2024-02-25,2026-12-04,Summer
+Benadryl,Cold,45,143,94.65,2024-01-16,2025-08-14,Winter
+Crocin,Fever,24,13,17.5,2023-03-11,2023-04-08,Winter
+Insulin,Diabetes,31,5,485.26,2023-10-25,2026-01-23,Rainy
+Allegra,Allergy,20,60,93.44,2023-12-25,2024-12-18,Rainy
+Crocin,Fever,14,74,73.77,2024-11-07,2026-01-23,Winter
+Metformin,Diabetes,6,151,468.37,2023-03-22,2025-06-13,Winter
+Vitamin C,Vitamins,29,138,63.3,2024-05-01,2026-09-10,Winter
+Vicks VapoRub,Cold,28,123,39.88,2024-02-28,2024-12-28,Summer
+Vicks VapoRub,Cold,89,92,73.75,2024-01-24,2024-04-18,Winter
+Ibuprofen,Pain Relief,11,184,93.63,2023-07-11,2024-10-07,Rainy
+Metformin,Diabetes,1,20,175.11,2023-04-27,2025-12-11,Summer
+Azithromycin,Fever,27,159,95.99,2023-03-29,2023-07-18,Summer
+Crocin,Fever,44,170,47.84,2024-02-17,2026-06-12,Rainy
+Insulin,Diabetes,3,151,199.83,2023-11-23,2024-02-16,Summer
+Azithromycin,Fever,12,164,40.45,2023-08-02,2023-11-10,Summer
+Crocin,Fever,13,25,67.32,2024-08-15,2025-11-22,Summer
+Vitamin C,Vitamins,6,158,97.22,2024-09-28,2027-06-16,Summer
+Crocin,Fever,37,25,83.9,2023-10-21,2024-02-15,Rainy
+Azithromycin,Fever,25,151,52.46,2023-05-27,2024-11-20,Winter
+Metformin,Diabetes,11,1,232.0,2023-07-06,2026-06-20,Winter
+Vitamin C,Vitamins,16,8,103.79,2023-04-07,2024-12-23,Winter
+Dolo 650,Fever,46,156,73.93,2023-07-03,2024-03-15,Winter
+Cetirizine,Allergy,48,138,62.61,2024-12-22,2026-12-15,Summer
+Metformin,Diabetes,20,164,176.69,2024-04-20,2025-08-11,Winter
+Paracetamol,Fever,28,183,79.14,2023-06-14,2024-10-16,Summer
+Allegra,Allergy,29,161,95.36,2024-08-04,2025-06-23,Rainy
+Benadryl,Cold,25,132,95.85,2023-12-17,2026-04-11,Winter
+Allegra,Allergy,69,126,21.18,2023-08-26,2024-10-19,Summer
+Paracetamol,Fever,1,171,61.16,2024-01-04,2024-05-28,Winter
+Crocin,Fever,79,37,59.09,2024-05-16,2027-04-09,Rainy
+Metformin,Diabetes,25,168,370.94,2024-06-02,2024-11-11,Winter
+Benadryl,Cold,41,144,26.57,2023-07-09,2024-07-10,Winter
+Crocin,Fever,8,54,22.08,2023-02-16,2023-03-12,Summer
+Benadryl,Cold,9,125,86.13,2023-12-14,2025-01-17,Rainy
+Benadryl,Cold,65,39,96.4,2023-08-12,2026-07-07,Winter
+Vitamin C,Vitamins,1,50,120.62,2023-03-14,2026-02-12,Rainy
+Vitamin C,Vitamins,46,7,49.19,2023-02-03,2023-03-26,Winter
+Allegra,Allergy,16,150,46.08,2024-11-03,2026-07-20,Rainy
+Insulin,Diabetes,6,197,140.77,2024-10-26,2024-12-26,Summer
+Ibuprofen,Pain Relief,1,173,84.37,2023-08-31,2024-08-07,Summer
+Vicks VapoRub,Cold,38,161,31.39,2023-10-30,2024-10-19,Rainy
+Allegra,Allergy,39,10,58.01,2023-06-12,2025-08-20,Summer
+Ibuprofen,Pain Relief,36,70,38.42,2023-09-04,2024-08-26,Winter
+Dolo 650,Fever,10,165,45.07,2024-04-26,2026-10-26,Summer
+Vitamin C,Vitamins,18,173,57.66,2023-10-04,2024-12-05,Summer
+Vicks VapoRub,Cold,77,25,56.36,2024-06-21,2026-11-19,Winter
+Metformin,Diabetes,48,72,387.32,2024-07-14,2025-12-05,Summer
+Ibuprofen,Pain Relief,28,77,92.55,2024-04-23,2025-01-27,Winter
+Cetirizine,Allergy,57,72,90.39,2024-12-17,2027-05-24,Summer
+Ibuprofen,Pain Relief,26,114,82.06,2024-05-02,2026-04-06,Rainy
+Vitamin C,Vitamins,30,28,135.56,2023-01-05,2025-09-29,Rainy
+Azithromycin,Fever,17,196,95.3,2024-11-22,2026-12-15,Summer
+Dolo 650,Fever,70,60,70.64,2024-02-07,2024-08-30,Rainy
+Vitamin C,Vitamins,26,33,25.87,2023-06-27,2025-12-24,Winter
+Metformin,Diabetes,35,61,408.74,2023-11-04,2024-03-01,Rainy
+Metformin,Diabetes,13,128,196.27,2023-05-02,2023-10-08,Rainy
+Paracetamol,Fever,28,18,75.37,2023-03-10,2024-01-11,Rainy
+Crocin,Fever,38,164,19.45,2024-07-01,2025-09-21,Rainy
+Crocin,Fever,82,125,22.31,2024-06-17,2025-02-24,Rainy
+Insulin,Diabetes,49,132,169.07,2023-08-31,2024-07-23,Rainy
+Paracetamol,Fever,51,128,68.6,2024-10-18,2027-07-22,Rainy
+Dolo 650,Fever,28,195,90.36,2023-02-25,2023-03-29,Summer
+Azithromycin,Fever,35,10,31.39,2024-07-22,2025-12-01,Winter
+Vicks VapoRub,Cold,22,93,71.28,2024-08-27,2025-07-12,Summer
+Dolo 650,Fever,57,178,60.81,2023-03-29,2023-08-26,Rainy
+Metformin,Diabetes,24,123,376.92,2024-08-25,2025-12-30,Rainy
+Dolo 650,Fever,47,200,83.66,2024-11-26,2026-05-16,Winter
+Ibuprofen,Pain Relief,26,156,70.26,2023-01-28,2023-09-11,Summer
+Dolo 650,Fever,48,47,35.75,2024-01-24,2026-08-23,Winter
+Cetirizine,Allergy,61,147,30.33,2024-05-14,2025-06-21,Summer
+Metformin,Diabetes,34,25,183.76,2024-07-11,2025-08-04,Summer
+Metformin,Diabetes,15,8,282.2,2023-08-10,2025-06-22,Summer
+Crocin,Fever,6,180,24.67,2024-08-29,2025-05-28,Summer
+Vicks VapoRub,Cold,58,37,10.26,2023-04-13,2025-09-25,Winter
+Allegra,Allergy,29,18,73.69,2023-03-05,2024-01-26,Winter
+Insulin,Diabetes,30,12,148.9,2024-11-28,2026-02-22,Winter
+Crocin,Fever,32,2,20.87,2024-03-13,2025-08-07,Winter
+Benadryl,Cold,45,82,86.79,2024-12-06,2026-02-18,Rainy
+Crocin,Fever,67,179,33.08,2024-04-19,2025-06-24,Rainy
+Paracetamol,Fever,1,189,45.57,2023-10-01,2026-03-03,Winter
+Vicks VapoRub,Cold,38,19,35.25,2024-04-10,2026-11-25,Winter
+Benadryl,Cold,48,45,53.27,2023-05-10,2024-01-20,Summer
+Vitamin C,Vitamins,43,155,52.92,2024-03-04,2025-02-02,Winter
+Paracetamol,Fever,43,102,24.55,2024-08-05,2025-03-25,Winter
+Benadryl,Cold,43,199,30.26,2024-03-02,2027-02-16,Summer
+Dolo 650,Fever,4,184,59.69,2024-05-03,2026-01-04,Summer
+Insulin,Diabetes,49,145,82.31,2023-08-03,2025-10-02,Winter
+Paracetamol,Fever,7,132,31.74,2024-01-23,2024-10-31,Summer
+Crocin,Fever,14,39,45.22,2023-05-06,2024-11-13,Winter
+Metformin,Diabetes,13,31,302.46,2023-01-22,2024-12-28,Summer
+Ibuprofen,Pain Relief,26,126,90.49,2023-01-13,2025-11-20,Rainy
+Dolo 650,Fever,47,72,20.1,2023-04-30,2024-10-06,Rainy
+Metformin,Diabetes,7,101,284.82,2024-11-10,2026-11-29,Winter
+Metformin,Diabetes,2,48,181.72,2024-10-26,2025-06-12,Rainy
+Vicks VapoRub,Cold,41,27,76.13,2024-02-24,2026-12-19,Summer
+Vicks VapoRub,Cold,37,10,43.85,2024-02-24,2026-02-25,Winter
+Metformin,Diabetes,31,122,399.97,2023-11-05,2024-03-22,Rainy
+Paracetamol,Fever,52,184,30.54,2024-07-10,2027-03-24,Rainy
+Insulin,Diabetes,34,6,197.04,2024-01-21,2025-06-02,Summer
+Azithromycin,Fever,46,188,56.51,2023-09-08,2025-02-23,Winter
+Ibuprofen,Pain Relief,6,47,85.89,2023-01-26,2023-09-06,Summer
+Benadryl,Cold,47,125,15.48,2023-03-27,2023-08-24,Winter
+Allegra,Allergy,50,5,81.15,2024-05-04,2025-11-05,Rainy
+Benadryl,Cold,43,61,55.25,2023-04-20,2024-03-25,Rainy
+Insulin,Diabetes,1,87,259.56,2024-09-21,2027-04-19,Rainy
+Ibuprofen,Pain Relief,45,196,21.9,2024-03-10,2024-07-12,Rainy
+Allegra,Allergy,50,60,61.58,2024-10-26,2026-10-22,Summer
+Metformin,Diabetes,32,104,67.57,2024-09-14,2027-03-11,Rainy
+Azithromycin,Fever,9,132,45.09,2024-02-25,2026-11-24,Winter
+Cetirizine,Allergy,54,27,21.92,2023-04-02,2024-02-17,Summer
+Crocin,Fever,35,72,65.3,2023-02-19,2023-04-04,Rainy
+Metformin,Diabetes,16,181,149.51,2024-03-17,2025-07-12,Winter
+Paracetamol,Fever,5,171,62.15,2024-03-05,2025-11-23,Summer
+Vitamin C,Vitamins,40,129,61.46,2024-03-18,2025-08-26,Summer
+Allegra,Allergy,46,92,59.52,2023-05-22,2024-03-22,Winter
+Insulin,Diabetes,21,139,367.56,2023-05-19,2024-09-27,Rainy
+Ibuprofen,Pain Relief,30,129,36.13,2024-06-04,2024-08-11,Rainy
+Paracetamol,Fever,43,25,34.25,2024-01-07,2026-06-18,Winter
+Vicks VapoRub,Cold,23,72,28.3,2024-12-20,2025-07-14,Summer
+Vicks VapoRub,Cold,76,120,30.72,2023-09-01,2025-06-10,Winter
+Ibuprofen,Pain Relief,17,184,56.51,2023-07-12,2024-08-29,Rainy
+Benadryl,Cold,29,55,14.87,2024-09-10,2027-03-21,Summer
+Cetirizine,Allergy,57,127,57.67,2024-09-30,2027-01-01,Summer
+Vitamin C,Vitamins,44,19,120.15,2024-12-03,2026-12-15,Rainy
+Paracetamol,Fever,12,168,37.01,2024-03-09,2024-07-28,Winter
+Benadryl,Cold,68,87,66.95,2023-11-17,2026-03-25,Winter
+Azithromycin,Fever,33,160,43.38,2024-12-01,2027-03-30,Summer
+Ibuprofen,Pain Relief,2,33,61.88,2023-04-20,2024-09-20,Summer
+Azithromycin,Fever,13,60,80.61,2023-08-03,2026-05-25,Summer
+Crocin,Fever,38,169,28.58,2024-04-06,2026-11-10,Summer
+Ibuprofen,Pain Relief,24,129,45.75,2023-08-27,2024-01-02,Rainy
+Ibuprofen,Pain Relief,21,116,31.44,2024-12-27,2027-12-22,Summer
+Allegra,Allergy,40,116,77.53,2023-10-24,2026-08-07,Rainy
+Paracetamol,Fever,7,172,93.18,2023-02-22,2025-08-09,Winter
+Ibuprofen,Pain Relief,10,178,34.64,2024-12-02,2026-04-13,Winter
+Benadryl,Cold,44,170,64.51,2023-11-21,2026-04-25,Rainy
+Insulin,Diabetes,43,101,320.67,2024-11-30,2026-11-02,Rainy
+Benadryl,Cold,62,56,82.7,2023-12-11,2026-05-30,Winter
+Crocin,Fever,2,14,97.2,2024-03-16,2024-08-23,Winter
+Metformin,Diabetes,16,155,459.94,2023-11-16,2024-02-24,Winter
+Vitamin C,Vitamins,2,192,48.91,2023-09-26,2025-09-28,Summer
+Insulin,Diabetes,29,44,278.26,2024-10-05,2027-01-16,Winter
+Vicks VapoRub,Cold,54,9,29.45,2023-10-09,2024-11-11,Winter
+Dolo 650,Fever,4,131,54.85,2024-10-08,2027-04-21,Winter
+Crocin,Fever,16,54,35.04,2023-02-28,2024-03-15,Summer
+Insulin,Diabetes,27,45,215.45,2024-12-09,2027-02-27,Rainy
+Ibuprofen,Pain Relief,30,200,29.02,2023-08-22,2026-05-14,Rainy
+Benadryl,Cold,45,160,25.29,2023-03-29,2025-11-26,Winter
+Paracetamol,Fever,15,127,72.43,2023-04-02,2023-04-28,Summer
+Metformin,Diabetes,24,166,362.69,2023-07-08,2026-03-20,Winter
+Cetirizine,Allergy,72,73,19.43,2023-10-21,2025-12-09,Summer
+Ibuprofen,Pain Relief,47,67,13.4,2023-03-24,2024-10-01,Summer
+Cetirizine,Allergy,41,191,85.78,2024-09-25,2025-08-18,Rainy
+Vitamin C,Vitamins,26,24,51.3,2024-04-06,2024-06-28,Rainy
+Dolo 650,Fever,20,200,30.42,2023-02-01,2025-06-09,Summer
+Crocin,Fever,20,74,79.2,2024-09-11,2025-07-14,Summer
+Allegra,Allergy,67,15,58.23,2024-02-05,2024-11-11,Summer
+Ibuprofen,Pain Relief,20,35,94.63,2024-10-23,2027-03-27,Rainy
+Vitamin C,Vitamins,41,186,20.8,2023-09-30,2026-09-11,Summer
+Azithromycin,Fever,11,155,40.97,2023-12-24,2024-12-16,Summer
+Vicks VapoRub,Cold,42,150,90.42,2023-12-29,2025-02-19,Summer
+Vicks VapoRub,Cold,12,86,17.99,2024-08-20,2025-11-29,Rainy
+Ibuprofen,Pain Relief,11,174,26.99,2023-01-11,2024-09-27,Winter
+Benadryl,Cold,21,185,83.72,2023-01-14,2024-06-19,Rainy
+Allegra,Allergy,6,159,96.52,2024-10-22,2027-02-06,Winter
+Crocin,Fever,39,128,98.35,2023-03-04,2026-02-16,Summer
+Crocin,Fever,77,53,83.58,2023-02-11,2024-07-23,Rainy
+Dolo 650,Fever,38,1,27.6,2024-12-27,2027-04-13,Rainy
+Paracetamol,Fever,19,148,39.37,2023-11-02,2025-07-19,Winter
+Ibuprofen,Pain Relief,22,133,89.7,2023-06-24,2025-07-03,Summer
+Vicks VapoRub,Cold,18,195,68.35,2024-11-15,2025-02-27,Rainy
+Paracetamol,Fever,16,175,63.44,2024-12-13,2026-02-16,Winter
+Paracetamol,Fever,13,96,79.9,2024-04-10,2024-04-24,Summer
+Ibuprofen,Pain Relief,49,23,74.31,2024-08-08,2026-05-13,Winter
+Benadryl,Cold,8,81,19.64,2024-09-21,2026-04-02,Rainy
+Dolo 650,Fever,33,168,58.68,2024-05-05,2026-05-10,Summer
+Vitamin C,Vitamins,16,181,50.36,2023-02-21,2023-05-03,Rainy
+Ibuprofen,Pain Relief,46,5,18.53,2023-07-04,2026-01-06,Winter
+Vitamin C,Vitamins,6,118,93.13,2024-04-17,2026-07-07,Summer
+Benadryl,Cold,64,49,20.96,2024-02-26,2026-11-27,Winter
+Metformin,Diabetes,47,38,358.3,2024-08-05,2026-01-19,Winter
+Dolo 650,Fever,12,63,70.12,2024-09-17,2024-12-30,Winter
+Crocin,Fever,57,33,70.74,2024-04-15,2024-08-15,Rainy
+Benadryl,Cold,73,11,81.99,2023-07-03,2024-10-20,Winter
+Cetirizine,Allergy,26,35,71.18,2024-09-17,2026-05-01,Rainy
+Paracetamol,Fever,15,11,98.86,2024-12-18,2025-06-28,Summer
+Crocin,Fever,38,118,37.91,2023-05-26,2024-01-04,Summer
+Metformin,Diabetes,36,169,305.56,2024-07-06,2026-11-09,Summer
+Vitamin C,Vitamins,31,1,125.64,2024-05-19,2027-01-29,Summer
+Allegra,Allergy,40,62,85.92,2024-02-24,2024-03-21,Summer
+Insulin,Diabetes,14,11,418.67,2024-03-18,2024-04-04,Winter
+Insulin,Diabetes,34,169,458.71,2024-08-11,2027-01-12,Summer
+Dolo 650,Fever,23,138,56.93,2023-09-10,2026-04-14,Summer
+Dolo 650,Fever,23,181,44.38,2024-07-19,2025-04-12,Summer
+Dolo 650,Fever,33,95,36.33,2024-04-16,2024-08-20,Summer
+Allegra,Allergy,40,86,72.7,2024-04-21,2026-05-14,Rainy
+Metformin,Diabetes,30,25,486.25,2023-10-11,2025-02-21,Winter
+Metformin,Diabetes,46,42,225.75,2023-06-12,2025-06-18,Summer
+Vitamin C,Vitamins,23,75,95.39,2024-08-12,2024-09-21,Winter
+Dolo 650,Fever,63,108,11.17,2023-02-01,2023-03-26,Rainy
+Allegra,Allergy,39,25,50.7,2023-01-06,2025-12-07,Winter
+Dolo 650,Fever,11,142,78.64,2024-09-20,2026-01-28,Winter
+Azithromycin,Fever,6,98,40.0,2024-07-17,2025-09-21,Winter
+Vicks VapoRub,Cold,70,19,35.78,2024-12-01,2026-04-17,Winter
+Allegra,Allergy,18,6,44.22,2023-01-08,2023-04-26,Winter
+Cetirizine,Allergy,35,107,60.85,2024-06-25,2024-08-16,Rainy
+Insulin,Diabetes,19,39,485.51,2023-04-27,2024-08-31,Summer
+Paracetamol,Fever,5,122,73.84,2024-05-19,2026-02-10,Winter
+Cetirizine,Allergy,74,200,77.24,2023-05-29,2024-02-12,Summer
+Allegra,Allergy,19,130,15.24,2024-09-07,2025-02-04,Rainy
+Azithromycin,Fever,58,86,16.47,2024-11-12,2027-03-16,Rainy
+Benadryl,Cold,36,48,44.12,2023-04-04,2023-11-15,Summer
+Vicks VapoRub,Cold,53,33,10.81,2024-02-24,2025-07-27,Winter
+Vitamin C,Vitamins,22,38,114.94,2024-01-12,2025-02-10,Winter
+Azithromycin,Fever,58,77,63.42,2024-09-16,2027-07-03,Rainy
+Allegra,Allergy,91,46,11.8,2023-01-01,2024-10-04,Summer
+Allegra,Allergy,57,117,50.63,2024-09-12,2026-11-20,Summer
+Metformin,Diabetes,10,95,470.94,2024-05-16,2025-10-02,Summer
+Ibuprofen,Pain Relief,41,164,29.1,2023-02-10,2025-05-13,Winter
+Vitamin C,Vitamins,13,150,125.15,2023-09-19,2024-04-12,Summer
+Metformin,Diabetes,46,197,389.7,2023-03-03,2023-08-08,Rainy
+Dolo 650,Fever,33,27,99.96,2024-04-17,2025-06-12,Summer
+Insulin,Diabetes,50,14,315.77,2023-01-29,2023-09-05,Summer
+Ibuprofen,Pain Relief,37,174,50.14,2023-08-07,2024-03-14,Rainy
+Allegra,Allergy,14,65,56.75,2023-07-03,2023-12-29,Rainy
+Ibuprofen,Pain Relief,21,22,77.29,2024-06-29,2024-12-22,Rainy
+Metformin,Diabetes,23,37,135.58,2023-03-04,2023-08-20,Rainy
+Insulin,Diabetes,35,153,219.66,2023-03-05,2025-01-15,Winter
+Metformin,Diabetes,14,187,357.73,2023-04-01,2024-07-15,Summer
+Dolo 650,Fever,34,28,42.45,2023-08-07,2023-12-18,Winter
+Ibuprofen,Pain Relief,41,63,27.68,2024-09-08,2024-12-12,Summer
+Metformin,Diabetes,8,56,135.73,2023-09-20,2024-03-21,Rainy
+Dolo 650,Fever,53,12,55.05,2024-08-27,2026-02-24,Rainy
+Vicks VapoRub,Cold,50,108,22.44,2023-07-10,2025-11-22,Winter
+Metformin,Diabetes,33,80,108.12,2024-01-17,2026-11-22,Summer
+Ibuprofen,Pain Relief,4,147,96.04,2023-11-26,2024-06-04,Summer
+Azithromycin,Fever,38,175,97.81,2024-01-29,2025-04-05,Rainy
+Vicks VapoRub,Cold,34,85,60.19,2024-03-22,2025-11-09,Summer
+Crocin,Fever,23,103,15.83,2023-02-09,2023-10-10,Winter
+Insulin,Diabetes,36,78,142.18,2023-11-30,2026-11-27,Summer
+Benadryl,Cold,28,115,38.51,2023-06-13,2024-01-08,Summer
+Vitamin C,Vitamins,37,6,58.39,2023-05-10,2025-10-26,Winter
+Allegra,Allergy,22,163,95.63,2023-04-26,2023-10-13,Rainy
+Dolo 650,Fever,9,73,62.45,2024-02-15,2025-06-08,Winter
+Insulin,Diabetes,23,47,132.47,2023-03-14,2023-07-13,Summer
+Vitamin C,Vitamins,24,123,33.89,2023-01-22,2023-02-16,Summer
+Allegra,Allergy,58,193,53.34,2023-06-13,2024-12-13,Summer
+Insulin,Diabetes,35,95,87.07,2023-02-13,2023-06-09,Summer
+Azithromycin,Fever,9,7,45.13,2024-04-27,2026-10-05,Summer
+Insulin,Diabetes,47,123,62.03,2023-04-25,2025-05-11,Rainy
+Crocin,Fever,10,195,39.77,2023-10-16,2026-05-21,Summer
+Dolo 650,Fever,45,88,56.74,2024-08-26,2026-05-14,Summer
+Metformin,Diabetes,26,159,118.7,2023-07-12,2026-01-20,Summer
+Vicks VapoRub,Cold,9,162,91.53,2024-01-19,2024-02-09,Rainy
+Insulin,Diabetes,28,123,456.73,2024-06-26,2025-01-12,Summer
+Benadryl,Cold,7,172,94.83,2024-08-23,2024-09-10,Rainy
+Vitamin C,Vitamins,17,105,119.93,2023-07-04,2025-12-21,Rainy
+Dolo 650,Fever,22,12,14.65,2024-10-16,2026-05-14,Winter
+Metformin,Diabetes,12,198,227.28,2023-07-17,2026-04-08,Rainy
+Vitamin C,Vitamins,4,179,118.86,2023-04-20,2026-04-09,Summer
+Insulin,Diabetes,46,167,107.76,2023-03-30,2023-12-12,Summer
+Vitamin C,Vitamins,2,36,112.45,2024-11-25,2026-11-30,Winter
+Crocin,Fever,8,37,94.23,2023-05-07,2026-04-29,Winter
+Azithromycin,Fever,47,39,14.06,2023-03-31,2024-04-04,Summer
+Crocin,Fever,13,76,66.77,2023-07-14,2024-06-16,Summer
+Paracetamol,Fever,80,106,18.48,2023-08-27,2024-07-18,Rainy
+Dolo 650,Fever,1,172,54.34,2023-06-01,2026-02-24,Summer
+Ibuprofen,Pain Relief,28,62,57.81,2023-12-15,2026-08-01,Rainy
+Benadryl,Cold,9,136,42.58,2023-05-24,2025-07-04,Summer
+Allegra,Allergy,29,151,74.82,2024-06-06,2026-09-20,Winter
+Insulin,Diabetes,49,185,71.3,2023-09-29,2025-12-18,Rainy
+Vitamin C,Vitamins,34,112,141.29,2024-05-28,2024-07-12,Winter
+Vicks VapoRub,Cold,37,143,56.23,2023-10-10,2023-12-20,Rainy
+Metformin,Diabetes,27,94,225.4,2023-08-07,2023-11-25,Rainy
+Ibuprofen,Pain Relief,41,17,12.91,2023-07-30,2024-06-12,Summer
+Insulin,Diabetes,49,153,419.49,2023-03-14,2023-07-01,Summer
+Cetirizine,Allergy,43,19,33.9,2023-01-23,2023-07-11,Winter
+Paracetamol,Fever,26,194,65.41,2023-03-26,2024-12-03,Winter
+Insulin,Diabetes,37,6,424.18,2023-08-06,2025-04-02,Summer
+Benadryl,Cold,71,150,49.77,2024-12-01,2026-01-27,Winter
+Vicks VapoRub,Cold,55,86,70.87,2024-12-15,2027-06-05,Winter
+Insulin,Diabetes,37,1,414.84,2023-10-11,2025-07-28,Summer
+Vitamin C,Vitamins,37,152,83.04,2024-07-14,2027-01-31,Rainy
+Dolo 650,Fever,27,54,21.27,2023-12-20,2024-04-11,Winter
+Cetirizine,Allergy,45,11,38.11,2023-05-31,2025-03-28,Winter
+Allegra,Allergy,29,1,48.27,2024-12-17,2026-08-17,Rainy
+Crocin,Fever,10,77,54.05,2024-03-22,2026-05-19,Summer
+Vicks VapoRub,Cold,43,75,94.99,2024-08-03,2026-06-08,Rainy
+Azithromycin,Fever,8,17,18.02,2024-01-05,2025-05-04,Summer
+Dolo 650,Fever,28,112,87.58,2023-08-15,2023-12-19,Winter
+Vicks VapoRub,Cold,10,121,74.79,2024-04-18,2026-03-10,Summer
+Ibuprofen,Pain Relief,11,112,38.19,2023-07-03,2024-02-19,Summer
+Vitamin C,Vitamins,41,120,72.44,2024-02-19,2026-11-08,Rainy
+Allegra,Allergy,41,33,21.88,2024-09-16,2027-05-11,Winter
+Azithromycin,Fever,13,91,70.66,2024-11-28,2027-08-26,Winter
+Dolo 650,Fever,49,188,70.36,2023-03-23,2025-10-24,Summer
+Crocin,Fever,28,73,15.72,2023-05-20,2024-08-06,Summer
+Dolo 650,Fever,73,25,15.25,2024-09-23,2026-01-17,Rainy
+Cetirizine,Allergy,15,1,65.69,2023-12-06,2025-11-07,Winter
+Ibuprofen,Pain Relief,15,186,85.59,2024-02-28,2026-05-13,Rainy
+Benadryl,Cold,92,109,40.89,2024-06-13,2027-04-08,Winter
+Paracetamol,Fever,37,101,73.74,2023-05-20,2026-02-08,Rainy
+Azithromycin,Fever,3,69,67.8,2023-09-28,2024-05-25,Summer
+Azithromycin,Fever,50,139,83.05,2024-04-14,2026-03-26,Rainy
+Ibuprofen,Pain Relief,11,91,81.92,2023-03-08,2025-02-14,Rainy
+Azithromycin,Fever,2,29,69.24,2023-04-27,2025-10-11,Summer
+Insulin,Diabetes,23,16,116.88,2023-05-09,2025-09-05,Winter
+Crocin,Fever,1,174,27.47,2024-05-06,2026-06-12,Winter
+Allegra,Allergy,2,75,16.25,2024-02-29,2025-08-15,Rainy
+Vitamin C,Vitamins,23,142,53.72,2023-07-29,2025-12-16,Rainy
+Crocin,Fever,4,33,81.77,2024-02-23,2026-11-23,Winter
+Metformin,Diabetes,1,193,305.78,2023-04-14,2026-01-12,Winter
+Vicks VapoRub,Cold,45,172,72.41,2024-08-04,2025-01-03,Winter
+Paracetamol,Fever,27,54,74.08,2023-07-08,2026-03-26,Summer
+Insulin,Diabetes,50,68,214.8,2024-01-01,2024-10-27,Summer
+Insulin,Diabetes,10,173,490.61,2023-03-30,2023-10-18,Summer
+Benadryl,Cold,11,27,79.61,2024-01-12,2024-07-23,Rainy
+Dolo 650,Fever,25,12,67.54,2024-05-04,2026-07-20,Summer
+Crocin,Fever,36,96,75.64,2024-05-30,2026-04-23,Rainy
+Vitamin C,Vitamins,28,72,144.08,2024-10-05,2025-09-10,Summer
+Cetirizine,Allergy,41,177,23.24,2023-08-27,2023-09-06,Rainy
+Dolo 650,Fever,40,108,55.89,2024-06-13,2026-12-22,Summer
+Vitamin C,Vitamins,5,6,28.45,2024-12-17,2025-01-02,Rainy
+Azithromycin,Fever,7,24,61.15,2024-03-05,2025-01-26,Winter
+Metformin,Diabetes,49,175,234.79,2024-03-23,2024-09-10,Summer
+Allegra,Allergy,27,39,46.92,2023-02-10,2024-12-31,Winter
+Allegra,Allergy,1,185,31.86,2023-10-10,2025-07-01,Rainy
+Paracetamol,Fever,44,83,52.43,2024-10-07,2026-09-30,Summer
+Crocin,Fever,32,162,35.6,2023-02-13,2024-01-25,Summer
+Azithromycin,Fever,35,72,40.63,2023-09-25,2025-12-13,Winter
+Vicks VapoRub,Cold,92,132,90.98,2023-12-11,2026-07-08,Winter
+Vitamin C,Vitamins,18,96,26.84,2023-04-19,2025-06-11,Winter
+Crocin,Fever,11,122,68.39,2023-12-29,2024-02-12,Winter
+Insulin,Diabetes,14,76,64.91,2023-04-30,2023-07-01,Winter
+Insulin,Diabetes,47,106,452.57,2023-12-05,2024-05-29,Rainy
+Dolo 650,Fever,20,159,93.39,2023-10-24,2024-09-19,Winter
+Metformin,Diabetes,11,148,71.97,2023-10-26,2025-08-26,Rainy
+Azithromycin,Fever,46,111,44.07,2023-03-31,2023-10-20,Summer
+Allegra,Allergy,70,117,19.78,2024-02-09,2024-10-19,Summer
+Vitamin C,Vitamins,3,170,40.34,2024-01-10,2026-11-27,Summer
+Allegra,Allergy,22,129,30.34,2024-12-23,2027-02-28,Rainy
+Vitamin C,Vitamins,13,138,72.12,2023-04-08,2024-01-06,Summer
+Cetirizine,Allergy,28,100,22.42,2023-03-25,2024-09-19,Rainy
+Crocin,Fever,18,6,38.35,2023-02-06,2025-01-17,Winter
+Ibuprofen,Pain Relief,14,155,93.56,2023-10-20,2024-02-10,Winter
+Cetirizine,Allergy,79,50,50.02,2024-04-21,2025-10-14,Summer
+Dolo 650,Fever,56,17,32.01,2023-11-14,2024-05-02,Rainy
+Paracetamol,Fever,45,155,87.44,2023-03-23,2024-02-28,Summer
+Cetirizine,Allergy,27,149,63.08,2023-05-09,2025-04-09,Winter
+Benadryl,Cold,78,40,62.41,2023-12-09,2025-10-28,Winter
+Ibuprofen,Pain Relief,8,173,64.15,2024-04-01,2024-08-25,Rainy
+Dolo 650,Fever,19,27,98.61,2023-10-06,2023-11-18,Summer
+Insulin,Diabetes,33,126,214.62,2023-12-04,2025-07-15,Summer
+Dolo 650,Fever,18,82,95.64,2024-10-07,2026-11-23,Summer
+Metformin,Diabetes,49,45,317.48,2024-08-20,2026-09-12,Rainy
+Vitamin C,Vitamins,20,66,90.15,2023-02-25,2025-07-17,Summer
+Insulin,Diabetes,10,134,395.63,2023-09-07,2026-08-24,Rainy
+Paracetamol,Fever,85,37,36.32,2024-10-10,2026-02-27,Rainy
+Insulin,Diabetes,44,164,68.21,2023-05-22,2023-08-09,Summer
+Ibuprofen,Pain Relief,23,112,11.99,2024-02-14,2025-04-09,Summer
+Dolo 650,Fever,38,59,49.46,2023-08-04,2025-08-31,Rainy
+Paracetamol,Fever,62,153,54.5,2024-09-19,2027-02-12,Rainy
+Metformin,Diabetes,15,75,470.92,2023-03-29,2023-12-29,Winter
+Allegra,Allergy,46,113,84.28,2024-12-29,2025-05-18,Winter
+Allegra,Allergy,36,27,37.06,2023-03-08,2024-05-05,Summer
+Vitamin C,Vitamins,1,39,108.84,2024-05-17,2027-04-29,Rainy
+Azithromycin,Fever,30,55,93.7,2024-07-29,2025-12-30,Rainy
+Benadryl,Cold,32,79,37.91,2024-06-01,2024-08-04,Summer
+Dolo 650,Fever,47,183,34.82,2024-04-08,2025-12-30,Summer
+Benadryl,Cold,6,110,21.18,2024-03-31,2025-04-20,Summer
+Ibuprofen,Pain Relief,46,1,95.48,2024-07-30,2026-05-29,Winter
+Metformin,Diabetes,11,199,123.31,2024-05-05,2025-04-09,Rainy
+Ibuprofen,Pain Relief,37,100,95.67,2023-07-13,2024-04-04,Rainy
+Vitamin C,Vitamins,27,173,93.8,2023-10-09,2025-01-19,Winter
+Vicks VapoRub,Cold,17,149,97.52,2023-03-31,2025-01-19,Summer
+Paracetamol,Fever,34,107,68.24,2023-03-14,2023-05-07,Winter
+Insulin,Diabetes,31,0,389.86,2023-03-28,2025-07-19,Winter
+Insulin,Diabetes,13,24,312.14,2023-09-22,2025-02-01,Summer
+Cetirizine,Allergy,77,122,81.22,2023-11-23,2024-01-11,Summer
+Vicks VapoRub,Cold,56,28,56.67,2023-12-21,2026-09-16,Winter
+Vicks VapoRub,Cold,3,65,62.31,2024-01-12,2026-10-19,Rainy
+Benadryl,Cold,15,182,69.25,2024-07-18,2024-12-27,Rainy
+Metformin,Diabetes,45,153,318.05,2023-05-13,2024-07-15,Summer
+Dolo 650,Fever,46,57,15.34,2023-04-13,2025-01-18,Rainy
+Azithromycin,Fever,5,66,45.96,2023-01-09,2025-08-07,Winter
+Cetirizine,Allergy,49,38,77.67,2024-06-16,2025-05-31,Rainy
+Azithromycin,Fever,66,82,35.17,2023-08-20,2024-10-28,Rainy
+Paracetamol,Fever,18,65,21.65,2023-02-12,2023-11-23,Summer
+Cetirizine,Allergy,4,164,30.92,2023-02-08,2024-11-30,Winter

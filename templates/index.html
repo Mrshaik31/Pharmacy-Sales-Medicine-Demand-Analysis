@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacy Sales & Demand Analysis</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h2>🏥 PharmaStats</h2>
+        </div>
+        <ul class="nav-links">
+            <li class="active"><a href="#dashboard">📊 Dashboard</a></li>
+            <li><a href="#analysis">📈 Analysis</a></li>
+            <li><a href="#predictions">🤖 Predict Demand</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Pharmacy Sales & Medicine Demand Analysis</h1>
+            <p>Monitor your sales, analyze seasonal trends, and predict future demand.</p>
+        </header>
+
+        <!-- KPI Cards -->
+        <section id="dashboard" class="kpi-section">
+            <div class="kpi-card primary">
+                <h3>Total Sales</h3>
+                <p id="kpi-sales">Loading...</p>
+                <span class="icon">💊</span>
+            </div>
+            <div class="kpi-card success">
+                <h3>Total Revenue</h3>
+                <p id="kpi-revenue">Loading...</p>
+                <span class="icon">💰</span>
+            </div>
+            <div class="kpi-card info">
+                <h3>Top Selling</h3>
+                <p id="kpi-top-med">Loading...</p>
+                <span class="icon">🏆</span>
+            </div>
+            <div class="kpi-card warning">
+                <h3>Low Stock</h3>
+                <p id="kpi-low-stock">Loading...</p>
+                <span class="icon">⚠️</span>
+            </div>
+            <div class="kpi-card danger">
+                <h3>Near Expiry</h3>
+                <p id="kpi-near-expiry">Loading...</p>
+                <span class="icon">⏱️</span>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section id="analysis" class="charts-section">
+            <div class="chart-container wide">
+                <h3>Monthly Revenue & Sales Trends</h3>
+                <canvas id="revenueChart"></canvas>
+            </div>
+            <div class="chart-row">
+                <div class="chart-container">
+                    <h3>Top Selling Medicines</h3>
+                    <canvas id="topMedsChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Seasonal Demand</h3>
+                    <canvas id="seasonChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Machine Learning Prediction Section -->
+        <section id="predictions" class="prediction-section">
+            <div class="prediction-card">
+                <h2>🤖 Predict Medicine Demand</h2>
+                <p>Use our trained Machine Learning model (Random Forest Regressor) to predict future demand based on the medicine category and season.</p>
+                
+                <form id="prediction-form">
+                    <div class="form-group">
+                        <label for="category">Medicine Category</label>
+                        <select id="category" required>
+                            <option value="" disabled selected>Select Category</option>
+                            <option value="Fever">Fever</option>
+                            <option value="Cold">Cold</option>
+                            <option value="Allergy">Allergy</option>
+                            <option value="Pain Relief">Pain Relief</option>
+                            <option value="Vitamins">Vitamins</option>
+                            <option value="Diabetes">Diabetes</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="season">Season</label>
+                        <select id="season" required>
+                            <option value="" disabled selected>Select Season</option>
+                            <option value="Summer">Summer</option>
+                            <option value="Winter">Winter</option>
+                            <option value="Rainy">Rainy</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-predict">Predict Demand</button>
+                </form>
+
+                <div id="prediction-result" class="result-box hidden">
+                    <h4>Predicted Demand:</h4>
+                    <div class="result-value">
+                        <span id="predicted-value">--</span> units
+                    </div>
+                    <p class="result-context">For <span id="res-cat"></span> medicines in <span id="res-season"></span>.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
